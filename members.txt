@@ -1,0 +1,4 @@
+1,Samuel Guevara,samuel02@gmail.com,15129543599,active
+2,Ana rose,anaros@hotmail.com,1234567945,active
+3,Dylan Discz,dylœhotmail.com,12323232343,inactive
+4,Salomon,salomon@gmail.com,13425637833,active
